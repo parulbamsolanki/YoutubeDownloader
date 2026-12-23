@@ -1,0 +1,16 @@
+# Python 3.12+
+yt-dlp==2026.12.12
+requests==2.34.2
+Pillow==13.0.0
+mutagen==1.48.1
+
+# Desktop UI
+customtkinter==6.0.0
+tkinterdnd2==0.7.0
+
+# Mobile UI (KivyMD preview on desktop; Android builds use Buildozer)
+kivy==2.3.2
+kivymd==1.2.0
+
+# Packaging (optional, Windows EXE build)
+pyinstaller==6.22.3

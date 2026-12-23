@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Build outputs
+build/
+dist/
+*.apk
+*.aab
+*.zip
+.buildozer/
+mobile_kivy/apk_src/
+
+# Logs and local data
+*.log
+.env
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
